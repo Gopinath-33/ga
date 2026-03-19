@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Love Anniversary 💖</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2 class="logo">GA Forever ❤️</h2>
+
+  <!-- Hamburger -->
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+  <nav id="navMenu">
+    <a href="#">Home</a>
+    <a href="#memories">Memories</a>
+    <a href="#game">Game</a>
+    <a href="#gallery">Gallery</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="content">
+    <h1>Happy Love Anniversary❤️‍🩹</h1>
+    <p id="typingText"></p>
+    <button onclick="showMessage()">Open My Heart 💌</button>
+  </div>
+</section>
+
+<!-- Popup -->
+<div id="loveMessage" class="love-message">
+  <div class="message-content">
+    💖 Happy 11 Years of Love, Gopinath ❤️ Abitha 💖 <br><br>
+
+    From a small tuition beginning…<br>
+    to a beautiful 11-year journey…<br>
+    our love has grown stronger every single day. ✨<br><br>
+
+    We started as two shy kids,<br>
+    became best friends,<br>
+    and slowly turned into each other’s forever. 💞<br><br>
+
+    Through fights, distance, tears, and smiles…<br>
+    we never gave up on each other. 💪❤️<br><br>
+
+    You are my strength,<br>
+    my happiness,<br>
+    and my forever reason to smile. 😊<br><br>
+
+    Here’s to our 11 years of love…<br>
+    and many more years together ahead. 🥂💍<br><br>
+
+    ❤️ I love you always, Abitha ❤️
+  </div>
+</div>
+
+<section id="memories" class="memories-section">
+
+  <div class="memory-box">
+    <img src="img/abi1.jpg">
+    <div class="memory-text">
+      <h2>First Selfie Photo</h2>
+      <p>“This was our first selfie together at Saravana Stores…
+Back when we were studying in 11th standard 💫
+A memory I can never forget, because it started everything 💖”</p>
+    </div>
+  </div>
+
+  <div class="memory-box reverse">
+    <img src="img/1bus.jpg">
+    <div class="memory-text">
+      <h2>First Bus Travel </h2>
+      <p>“Our first bus travel together from Chathiram Bus Stand to Mannachanallur…
+A small journey, but a big beginning for us 💫
+That ride became a memory I’ll never forget 💖”</p>
+    </div>
+  </div>
+
+  <div class="memory-box">
+    <img src="img/ipa.jpg">
+    <div class="memory-text">
+      <h2>Every Moment With You is My Forever </h2>
+      <p>“With you, even an ordinary day feels like magic ✨
+Your smile is my favorite place to be 💞
+Every moment with you is a piece of my forever ❤️”</p>
+    </div>
+  </div>
+
+</section>
+
+<section id="game">
+
+  <h2>Love Crush 💘</h2>
+
+  <div id="board"></div>
+
+  <h3>Score: <span id="score">0</span> ❤️</h3>
+
+</section>
+<!-- 💍 Proposal -->
+<div id="proposal" class="proposal">
+  <div class="proposal-box">
+    <span class="close-btn" onclick="closeProposal()">✖</span>
+    <h2>Will you marry me? 💍❤️</h2>
+    <button onclick="acceptLove()">Yes 💖</button>
+    <button id="noBtn">No 😜</button>
+  </div>
+</div>
+
+<!-- 🎉 Success -->
+<div id="success" class="success">
+  <div class="success-box">
+    <span class="close-btn" onclick="closeSuccess()">✖</span>
+    💖 She said YES! 💍<br>
+    After 11 years of our journey from a small tuition love to a lifetime bond today marks the beginning of our forever. Through every smile, every tear, and every moment, you have been my everything. I will love you endlessly. 💖
+  </div>
+</div>
+
+<canvas id="confetti"></canvas>
+
+<section class="gallery-section" id="gallery">
+
+<h2>Our Beautiful Moments 📸</h2>
+
+<div class="gallery-grid">
+
+
+
+<!-- 1 -->
+<div class="gallery-card">
+  <img src="img/abi1.jpg">
+  <div class="gallery-info">
+    <h3>First Selfie Photo💖</h3>
+    <p>📅 2021</p>
+    <p>📍Saravana Stores</p>
+    <p class="desc">Our story started with a smile ❤️</p>
+  </div>
+</div>
+
+<!-- 2 -->
+<div class="gallery-card">
+  <img src="img/1bus.jpg">
+  <div class="gallery-info">
+    <h3>First Bus Travel 😊</h3>
+    <p>📅 2023</p>
+    <p>📍 Chathiram Bus Stand to Mannachanallur </p>
+    <p class="desc">Every moment feels special 💫</p>
+  </div>
+</div>
+
+<!-- 3 -->
+<div class="gallery-card">
+  <img src="img/12annual.jpg">
+  <div class="gallery-info">
+    <h3>Annual Day</h3>
+    <p>📅 2023</p>
+    <p>📍 Rasampalayam</p>
+    <p class="desc">Saravanabhava School Annual Day…</p>
+  </div>
+</div>
+
+<!-- 4 -->
+<div class="gallery-card">
+  <img src="img/fiertouting.jpg">
+  <div class="gallery-info">
+    <h3>First Outing</h3>
+    <p>📅 2023</p>
+    <p>📍 Perambalur</p>
+    <p class="desc">Our first outing in Perambalur 💖
+Where memories began ✨</p>
+  </div>
+</div>
+
+<!-- 5 -->
+<div class="gallery-card">
+  <img src="img/fo.jpg">
+  <div class="gallery-info">
+    <h3>Second Outing in Perambalur</h3>
+    <p>📅 2023</p>
+    <p>📍 Perambalur</p>
+    <p class="desc">Back to the same place, but with even more love ❤️</p>
+  </div>
+</div>
+
+<!-- 6 -->
+<div class="gallery-card">
+  <img src="img/cakeday.jpg">
+  <div class="gallery-info">
+    <h3>Cake Day Outing</h3>
+    <p>📅 2023</p>
+    <p>📍 Perambalur</p>
+    <p class="desc">Sweet moments at the cake shop, sweeter with you ❤️</p>
+  </div>
+</div>
+
+<!-- 7 -->
+<div class="gallery-card">
+  <img src="img/archana.jpg">
+  <div class="gallery-info">
+    <h3>Little Moments</h3>
+    <p>📅 2024</p>
+    <p>📍 Tollgate</p>
+    <p class="desc">These small memories mean everything to me ❤️</p>
+  </div>
+</div>
+
+<!-- 8 -->
+<div class="gallery-card">
+  <img src="img/rosemilk.jpg">
+  <div class="gallery-info">
+    <h3>Rosemilk Date in Perambalur </h3>
+    <p>📅 2024</p>
+    <p>📍 Perambalur</p>
+    <p class="desc">Sweet drink… sweeter moments with you ❤️</p>
+  </div>
+</div>
+
+<!-- 9 -->
+<div class="gallery-card">
+  <img src="img/madurai.jpg">
+  <div class="gallery-info">
+    <h3>Madurai Temple Visit</h3>
+    <p>📅 2025</p>
+    <p>📍 Madurai</p>
+    <p class="desc">Together in prayers, together forever ❤️</p>
+  </div>
+</div>
+
+<!-- 10 -->
+<div class="gallery-card">
+  <img src="img/nptl.jpg">
+  <div class="gallery-info">
+    <h3>Love Beyond Everything</h3>
+    <p>📅 2025</p>
+    <p>📍 Thuraiyur</p>
+    <p class="desc">No matter the place or time… it’s always you and me 💖</p>
+  </div>
+</div>
+
+<!-- 11 -->
+<div class="gallery-card">
+  <img src="img/pongal.jpg">
+  <div class="gallery-info">
+    <h3>Pongal Celebration</h3>
+    <p>📅 2026</p>
+    <p>📍 Perambalur</p>
+    <p class="desc">Festivals feel more special when I’m with you ❤️</p>
+  </div>
+</div>
+
+<!-- 12 -->
+<div class="gallery-card">
+  <img src="img/ipa.jpg">
+  <div class="gallery-info">
+    <h3>Yesterday’s Smile</h3>
+    <p>📅 2026</p>
+    <p>📍 Mannchanallur</p>
+    <p class="desc">Every new day with you feels like a new happiness</p>
+  </div>
+</div>
+
+
+</div>
+
+
+</div>
+
+</section>
+<footer class="footer">
+  <h3>💖 Together Since 💖</h3>
+  <p>20 March 2016 → 20 March 2026</p>
+  <p class="year-text">✨ Welcome to Our 11th Year of Love 💖</p>
+
+  <div id="loveTime"></div>
+
+  <p class="footer-love">Made with ❤️ by Gopinath for Abitha</p>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
